@@ -8,6 +8,16 @@
 - **イベント日程**: 2026年3月7日(土) - 8日(日)
 - **目的**: イベント告知・情報提供・ブランディング
 
+公開サイト: https://live-info-web.vercel.app
+
+## サイトの様子
+
+サイトで実際に使われているロゴとライブ写真です。出演者紹介では各アーティストの写真も掲載しています。
+
+| ロゴ | DAY1 | DAY2 |
+| :---: | :---: | :---: |
+| <img src="public/multi_orbit_logo.png" width="260" alt="multi-orbitのロゴ"> | <img src="public/images/live/day1.jpg" width="260" alt="ライブ1日目の写真"> | <img src="public/images/live/day2.jpg" width="260" alt="ライブ2日目の写真"> |
+
 ---
 
 ## コア技術スタック
