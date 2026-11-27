@@ -12,7 +12,13 @@
 
 ## サイトの様子
 
-サイトで実際に使われているロゴとライブ写真です。出演者紹介では各アーティストの写真も掲載しています。
+実際のサイト画面です。
+
+| トップ | 出演者一覧 | ライブレポート |
+| :---: | :---: | :---: |
+| <img src="docs/images/screen-top.png" width="300" alt="トップ画面"> | <img src="docs/images/screen-artists.png" width="300" alt="出演者一覧"> | <img src="docs/images/screen-report.png" width="300" alt="ライブレポート"> |
+
+サイトで使われているロゴとライブ写真です。
 
 | ロゴ | DAY1 | DAY2 |
 | :---: | :---: | :---: |
